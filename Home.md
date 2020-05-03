@@ -1,3 +1,6 @@
 Welcome to my Houdini Wiki!
 
-- [[Disable Collisions]]
+**Reference**
+
+- [Bullet Solver DOP](https://www.sidefx.com/docs/houdini/nodes/dop/bulletrbdsolver.html)
+- [RBD Packed Object DOP](https://www.sidefx.com/docs/houdini/nodes/dop/rbdpackedobject.html)
