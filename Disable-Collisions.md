@@ -1,6 +1,6 @@
 > How do you disable collisions between a pair of rigid bodies?
 
-- [Using Attributes](#using)
+- [Using Attributes](#using-collisiongroup-and-collisionignore)
 - [Using Constraints](#using-constraints)
 
 <br>
