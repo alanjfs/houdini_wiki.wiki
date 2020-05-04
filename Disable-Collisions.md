@@ -1,6 +1,31 @@
 > How do you disable collisions between a pair of rigid bodies?
 
-One method is making a Hard Constraint that does nothing except disable collisions.
+- [Using Attributes](#using)
+- [Using Constraints](#using-constraints)
+
+<br>
+
+### Using `@collisiongroup` and `@collisionignore`
+
+The [RBD Packed Object](https://www.sidefx.com/docs/houdini/nodes/dop/rbdpackedobject.html) documentation lists two attributes involving collisions that are of relevance.
+
+- `@collisiongroup` Add an object to a group
+- `@collisionignore` Exclude collisions with objects in a group
+
+```c
+s@collisiongroup = "boxes";
+s@collisionignore = "boxes";
+```
+
+Thus, both adding and ignoring objects of the same group results in everything in the group acting independently.
+
+<br>
+
+### Using Constraints
+
+Another method is making a Hard Constraint that does nothing except disable collisions.
+
+[disablecollisions.zip](https://github.com/alanjfs/houdini_wiki/files/4573076/disablecollisions.zip)
 
 ![disablecollisions2](https://user-images.githubusercontent.com/47274066/80913662-3121aa00-8d3e-11ea-859e-5f25cb3108ea.gif)
 
